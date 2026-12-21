@@ -1,0 +1,60 @@
+3D Celestial Sphere Simulator (v6.7.7) — Licensing & Third-Party Notices
+========================================================================
+
+1. PROJECT LICENSE (DUAL-LAYER)
+--------------------------------
+- Simulation Software & 3D Rendering Engine:
+  All Rights Reserved. Free for classroom projection, science education,
+  and non-commercial personal learning. Unauthorized commercial use,
+  redistribution, unattributed mirroring, or reverse engineering is prohibited.
+
+- Teaching Scripts, Guides & Classroom Screenshots:
+  Licensed under Creative Commons Attribution-NonCommercial-NoDerivatives 4.0
+  International (CC BY-NC-ND 4.0).
+  https://creativecommons.org/licenses/by-nc-nd/4.0/
+
+2. SCIENTIFIC EPHEMERIS & IMAGERY SOURCES
+-----------------------------------------
+- 4K Milky Way Panorama: NASA SVS Deep Star Maps 2020 (Public Domain)
+- 4K Earth Surface & Fair Clouds: NASA Visible Earth Blue Marble
+  (Public Domain; preprocessing reference: turban/webgl-earth, MIT License)
+- 2017 Total Solar Eclipse Corona: NASA / Aubrey Gemignani (NHQ201708210100,
+  Public Domain / PD-USGov-NASA)
+- Lunar Surface & Elevation: NASA / GSFC / ASU LROC & LOLA; USGS Clementine
+  (Public Domain)
+- Star Catalog & 88 Constellation Boundaries: ESA Hipparcos; Yale Bright Star
+  Catalog; IAU (Public scientific data)
+
+Disclaimer: NASA, ESA, and IAU imagery/catalogs are used strictly for
+educational visualization and do not imply endorsement by those agencies.
+
+3. THIRD-PARTY OPEN-SOURCE LIBRARIES, FONTS & RUNTIME
+-----------------------------------------------------
+- Three.js r170 (MIT License)
+  https://github.com/mrdoob/three.js
+  Copyright (c) 2010-2024 Three.js Authors
+
+- Astronomy Engine v2.1.19 (MIT License)
+  https://github.com/cosinekitty/astronomy
+  Copyright (c) 2019-2023 Don Cross
+
+- troika-three-text & bundled dependencies (MIT License):
+  * Typr.ts (https://github.com/fredli74/Typr.ts)
+  * fflate (https://github.com/101arrowz/fflate)
+  * @unicode-font-resolver/client (https://github.com/lojjic/unicode-font-resolver)
+
+- woff2otf.js (Apache License 2.0, inside troika bundle)
+  https://github.com/arty-name/woff2otf
+  https://www.apache.org/licenses/LICENSE-2.0
+
+- Tweakpane v3.1.10 (MIT License)
+  Copyright (c) 2016 cocopon
+
+- three-perf v1.0.11 (MIT License)
+
+- Fonts via Google Fonts (SIL Open Font License 1.1):
+  Orbitron, Noto Sans TC, LXGW WenKai TC, Klee One, Caveat
+  https://openfontlicense.org/
+
+- Microsoft Edge WebView2 SDK (optional Windows .scr screensaver package):
+  Redistributed under Microsoft WebView2 Runtime/SDK license terms.
