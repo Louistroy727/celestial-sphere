@@ -1,4 +1,4 @@
-3D Celestial Sphere Simulator (v6.8.9) — Legal & Third-Party Notices
+3D Celestial Sphere Simulator (v6.9.1) — Legal & Third-Party Notices
 ====================================================================
 
 1. PROJECT LICENSE (DUAL-LAYER)
